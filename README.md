@@ -1,5 +1,7 @@
 <img width="1952" height="1521" alt="image" src="https://github.com/user-attachments/assets/715bcb0a-8d95-4dbf-8d6d-ee1ebf347bad" />
 
+
+(Note the image maybe outdated)
 Credits to EJSnow, OneSerendipity, Splitwirez, juniper7 for the original skins and resources (gonna edit the credits if i forgot later)
 
 
@@ -14,7 +16,7 @@ Windows 7 (Aero 10.1)
 - A variant of Windows 7 Dark, which is made for use with Aero 10.1
 
 VISTALike Remastered
-- My polished version of the original Vistalike.
+- My polished version of the original Vistalike. Because of limitations this is close to what we have to Vista's Start Menu
 
 VISTALike Dark
 - A dark mode version of the Vista Startmenu. I'm pretty sure im like the only one who attempted this. (If the scrollbar is white, enable Vista Scrollbar. This will be fixed soon)
@@ -22,7 +24,7 @@ VISTALike Dark
 Windows 8 and Windows 8 Dark Remastered
 - My polished takes on these two, they aren't accurate to Windows 8 RT's Start Menu, but they do certainly fit well with the taskbar and Window 10's too.
 
-Added features is much better glass for the 8 skins (i tried), padding options, disable transparency (great for windows 7 basic themes) 120 DPI.
+Added features is much better glass for the 8 skins (i tried), padding options, disable transparency (great for windows 7 basic-like) and 120 DPI support (attempted)
 
 
 
