@@ -32,7 +32,9 @@ Questions:
 
 Can I remix these skins?
 - Of course. I feel like im the only one whos doing something with Openshell
+
 Is this accurate?
 - Not 100% but my goal is to be almost as accurate.
+
 Does this restore glass?
 - The skin itself does not restore glass, accurately it has support for it. To restore openshell glass on new versions like Windows 11 use DWMBlurGlass or Openglass
