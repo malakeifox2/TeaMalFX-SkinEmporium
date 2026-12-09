@@ -9,27 +9,28 @@ Either install and extract rar into Openshell's Skins folder, or check out the i
 
 **My motives:**
 
-Originally I Intended to do just an update to my WIndows 7 Dark Skin, However I realized the potential, I decided to have the skins I done into one file, mainly because ever since the release of my Dark 7 Skin I had done more.
+In 2026 I wanted to try and modernize Juniper7's dark skin, so I used EJSnow's Windows 7 Skin to do so (I wasn't good with bitmaps yet). Soon enough I realized the potential as, it looks like im the only one in the modern day dedicated to doing openshell skins. 
       
-My motivations is to polish these skins for my use. You can download them by clicking on the Skins folder and you can download whatever you like or get the zip in releases. Preferably I do it in the skins folder so I can update easily
+My motivation is to polish these skins to be as accurate and polished as possible. Especially since no one polished the Vistalike skin before.
+
+**Skins Included**
 
 Windows 7 Dark
 - A darker version of Aero 10.1. Going to switch names in the future
 
 Windows 7 (Aero 10.1) 
-- A variant of Windows 7 Dark, which is made for use with Aero 10.1
+- A variant of Windows 7 Dark, which is made for use with Aero 10.1 theme by Vaporvance.
 
 VISTALike Remastered
 - My polished version of the original Vistalike. Because of limitations this is close to what we have to Vista's Start Menu
 
 VISTALike Dark
-- A dark mode version of the Vista Startmenu. I'm pretty sure im like the only one who attempted this. (If the scrollbar is white, enable Vista Scrollbar. This will be fixed soon)
+- A dark mode version of the Vista Startmenu. I'm pretty sure im like the only one who attempted this. (If the scrollbar is white, enable Vista Scrollbar. This will change soon without having to enable the option)
 
 Windows 8 and Windows 8 Dark Remastered
 - My polished takes on these two, they aren't accurate to Windows 8 RT's Start Menu, but they do certainly fit well with the taskbar and Window 10's too.
 
-Added features is much better glass for the 8 skins (i tried), padding options, disable transparency (great for windows 7 basic-like) and 120 DPI support (attempted)
-
+Added features is much better glass for the 8 skins (i tried), padding options, disable transparency (great for windows 7 basic-like), text padding settings, and 120 DPI support (attempted)
 
 
 **Questions:**
