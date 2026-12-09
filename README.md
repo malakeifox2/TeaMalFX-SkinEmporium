@@ -4,6 +4,10 @@
 (Note the image maybe outdated)
 Credits to EJSnow, OneSerendipity, Splitwirez, juniper7 for the original skins and resources (gonna edit the credits if i forgot later)
 
+**Instructions:**
+Either install and extract rar into Openshell's Skins folder, or check out the individual (most updated) skins in the Skins folder. If your confused how to download them, download them raw.
+
+**My motives:**
 
 Originally I Intended to do just an update to my WIndows 7 Dark Skin, However I realized the potential, I decided to have the skins I done into one file, mainly because ever since the release of my Dark 7 Skin I had done more.
       
@@ -28,7 +32,7 @@ Added features is much better glass for the 8 skins (i tried), padding options, 
 
 
 
-Questions:
+**Questions:**
 
 Can I remix these skins?
 - Of course. I feel like im the only one whos doing something with Openshell
