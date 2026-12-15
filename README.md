@@ -5,7 +5,7 @@
 Credits to EJSnow, OneSerendipity, Splitwirez, juniper7 for the original skins and resources (gonna edit the credits if i forgot later)
 
 **Instructions:**
-Either install and extract rar into Openshell's Skins folder, or check out the individual (most updated) skins in the Skins folder. If your confused how to download them, download them raw.
+Either install and extract rar into Openshell's Skins folder. OR you can choose individual skins you like. I recommend this as they are the most updated than the pack. If your new to Github (assuming you came from the deviantart), download them raw, thatll help. 
 
 **My motives:**
 
